@@ -58,7 +58,7 @@ src/
 
 ---
 
-**Repositorio GitHub:** \[Pega aquí el enlace al repositorio]
+**Repositorio GitHub:** \[(https://github.com/befernandezninoduoc/Sem3_POO_BenjaminFernandezNino.git)]
 **Fecha de entrega:** \[09/11/2025]
 
 ---
